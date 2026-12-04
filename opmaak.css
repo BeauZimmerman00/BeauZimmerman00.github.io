@@ -425,3 +425,37 @@ a {
     border: 2px solid #B7F34A;
     border-radius: 12px;
 }
+
+/* Vormgeving van het voorbeeld over invoer, verwerking en uitvoer. */
+.ivuo-voorbeeld {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+/* Vormgeving van iedere stap. */
+.ivuo-stap {
+    width: 100%;
+    max-width: 500px;
+    padding: 22px;
+    background-color: #202820;
+    border: 1px solid #B7F34A;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* Nummer van iedere stap. */
+.ivuo-nummer {
+    color: #B7F34A;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Pijlen tussen de stappen. */
+.ivuo-pijl {
+    color: #B7F34A;
+    font-size: 28px;
+    font-weight: bold;
+}
